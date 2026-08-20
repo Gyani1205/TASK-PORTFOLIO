@@ -2,6 +2,17 @@
 
 A responsive single-page portfolio website created for the Syntecxhub Front-End Development internship task.
 
+
+## 🔗 Live Demo
+
+🚀 **Live Website:**  
+https://syntecxhub-portfolio-website-zeta.vercel.app
+
+💻 **GitHub Repository:**  
+https://github.com/Gyani1205/Syntecxhub_Portfolio_Website
+
+---
+
 ## Project
 
 **Syntecxhub Project 1 — Portfolio Website**
